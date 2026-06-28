@@ -1,7 +1,6 @@
 package com.SalambekMagamadov.TestLesson.data.repoImpols.collectionFrw;
 
 import com.SalambekMagamadov.TestLesson.domain.model.IMenuItem;
-import com.SalambekMagamadov.TestLesson.domain.model.MenuItem;
 import com.SalambekMagamadov.TestLesson.domain.model.MenuSection;
 import com.SalambekMagamadov.TestLesson.domain.repo.MenuItemRepo;
 import org.springframework.stereotype.Repository;
@@ -49,5 +48,10 @@ public class MenuItemRepoImpl implements MenuItemRepo {
     @Override
     public void deleteMenuItem(IMenuItem menuItem) {
         items.remove(menuItem);
+    }
+
+    @Override
+    public void deleteAll() {
+
     }
 }
